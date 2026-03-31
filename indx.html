@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering DOM - 15 Exercícios Concluídos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="titulo-principal">Explorador de DOM 2.0</h1>
+        <div class="controles-header">
+            <button id="btn-theme-toggle">Alternar Tema</button>
+            <a id="link-dinamico" href="#" style="margin-left: 15px;">Link da Escola</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card" id="secao-familia">
+            <h2>1. Árvore e Parentesco</h2>
+            <button id="btn-toggle-familia">Mostrar/Esconder Lista (Ex 4)</button>
+            <div id="container-pai" class="caixa-teste">
+                <p>Sou o Filho 1</p>
+                <span id="filho-foco">Sou o Filho 2 (Alvo)</span>
+                <p>Sou o Filho 3</p>
+            </div>
+            <button onclick="explorarParentesco()">Mapear no Console</button>
+        </section>
+
+        <section class="card" id="secao-selecao">
+            <h2>2. Seleção e Estilos</h2>
+            <input type="text" id="input-busca" placeholder="Buscar item (Ex 9)...">
+            
+            <div class="lista-itens">
+                <div class="item-teste">Item A</div>
+                <div class="item-teste">Item B</div>
+                <div class="item-teste">Item C</div>
+            </div>
+
+            <div class="controles">
+                <button id="btn-estilo-massa">Destacar Todos</button>
+                <button id="btn-reset">Resetar Tudo</button>
+            </div>
+        </section>
+
+        <section class="card" id="secao-sistema">
+            <h2>3. Gerador de Logs</h2>
+            <div class="input-group">
+                <input type="text" id="input-log" placeholder="Digite uma mensagem...">
+                <button id="btn-add-log">Gerar Log</button>
+            </div>
+            <p id="contador-cliques">Cliques no Gerar Log: 0</p>
+            <ul id="lista-logs">
+                </ul>
+        </section>
+
+        <section class="card">
+            <h2>4. Efeito Especial</h2>
+            <p id="texto-simulador">Aguardando comando...</p>
+            <button id="btn-maquina">Iniciar Máquina de Escrever</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
